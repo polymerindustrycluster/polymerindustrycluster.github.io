@@ -20,7 +20,7 @@ body {margin:0; background:var(--bg); color:var(--text); font:18px/1.45 Lato,"Se
 .wrap {width:min(980px,calc(100% - 40px)); margin-inline:auto}
 h1,h2,p {margin:0}
 h1,h2 {line-height:1.15; font-weight:900}
-h1 {font-size:40px; margin:40px 0 24px; text-wrap:balance}
+h1 {font-size:40px; margin:40px 0 8px; text-wrap:balance}
 h2 {font-size:28px}
 a {color:var(--teal); text-underline-offset:.16em}
 a:focus-visible {outline:3px solid var(--teal); outline-offset:3px}
@@ -28,6 +28,7 @@ a:focus-visible {outline:3px solid var(--teal); outline-offset:3px}
 .mast a {display:inline-flex; align-items:center; gap:12px; min-height:50px; color:inherit; text-decoration:none; font-weight:900}
 .mast a:focus-visible {outline-color:white}
 .mast img {display:block}
+.intro {max-width:56ch; margin-bottom:24px}
 .cards {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px}
 .card {display:block; color:var(--text); text-decoration:none}
 .card img {display:block; width:100%; height:auto; margin-bottom:12px}
@@ -38,13 +39,14 @@ a:focus-visible {outline:3px solid var(--teal); outline-offset:3px}
 .row {display:grid; grid-template-columns:9rem 1fr; gap:12px; align-items:center; min-height:52px; padding:8px 0; border-bottom:1px solid var(--line); text-decoration:none}
 a.row:hover b {text-decoration:underline}
 .method p {max-width:56ch; margin-top:8px}
+.method a {display:inline-block; min-height:24px}
 footer {margin-top:32px; padding:16px 0 24px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
 footer p {max-width:54ch}
 footer a {display:inline-flex; align-items:center; min-height:28px}
 footer nav {display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:6px}
 @media (max-width:640px) {
   body {font-size:16px}
-  h1 {font-size:28px; margin:24px 0 18px}
+  h1 {font-size:28px; margin:24px 0 8px}
   h2 {font-size:22px}
   .cards {grid-template-columns:1fr; gap:20px}
   .card img {margin-bottom:8px}
@@ -59,6 +61,7 @@ footer nav {display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:6px}
 </div></header>
 <main class="wrap">
   <h1>The work, with the working shown.</h1>
+  <p class="intro">Explore open data, methods and tools from Northeast Ohio’s Polymer Industry Cluster.</p>
   <div class="cards">
     <a class="card" href="/evidence-room/">
       <img src="img/patents.jpg" width="492" height="328" alt="Ohio and US trend lines show polymer patent filings falling faster than patent filings overall.">
@@ -72,15 +75,16 @@ footer nav {display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:6px}
     </a>
   </div>
   <section class="tools">
-    <h2>Tools</h2>
+    <h2>Other projects</h2>
     <a class="row" href="https://github.com/polymerindustrycluster/pic-geo"><b>pic-geo</b><span>PIC county footprints for Python.</span></a>
     <a class="row" href="https://picinnovation.org/catena"><b>Catena</b><span>A game about polymer chains.</span></a>
     <div class="row"><b>pic-charts</b><span>Python chart tools, in preparation.</span></div>
   </section>
   <section class="method">
     <h2>Check the work</h2>
-    <p>Rebuild the Atlas database from its CSV files.</p>
-    <p>Read what would prove an Evidence Room finding wrong. To challenge it, open an issue with the sentence, your result and how you got it.</p>
+    <p><a href="https://github.com/polymerindustrycluster/polymer-atlas#using-the-data">Rebuild the Atlas database</a> from its CSV files.</p>
+    <p>Read what would <a href="/evidence-room/patents/#:~:text=What%20would%20prove%20this%20page%20wrong">prove the patent finding wrong</a>.</p>
+    <p>To challenge an Evidence Room finding, <a href="https://github.com/polymerindustrycluster/evidence-room/issues">open an issue</a> with the sentence, your result and how you got it.</p>
   </section>
 </main>
 <footer><div class="wrap">
